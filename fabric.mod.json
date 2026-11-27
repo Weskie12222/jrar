@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "tractorsub",
+	"version": "${version}",
+	"name": "Tractor & Submarine",
+	"description": "A drivable tractor with engine sound, and an amphibious submarine that drives on land and dives in the sea.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"icon": "assets/tractorsub/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.tractorsub.TractorSubMod"],
+		"client": ["com.tractorsub.client.TractorSubClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

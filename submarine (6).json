@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": ["IGI", "ITI", "III"],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"G": "minecraft:glass",
+		"T": "tractorsub:tractor"
+	},
+	"result": { "id": "tractorsub:submarine" }
+}

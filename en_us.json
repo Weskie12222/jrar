@@ -1,0 +1,8 @@
+{
+	"entity.tractorsub.tractor": "Tractor",
+	"entity.tractorsub.submarine": "Submarine",
+	"item.tractorsub.tractor": "Tractor",
+	"item.tractorsub.submarine": "Submarine",
+	"subtitles.tractorsub.tractor_engine": "Tractor engine chugs",
+	"subtitles.tractorsub.submarine_dive": "Submarine hums"
+}

@@ -1,0 +1,10 @@
+{
+	"tractor_engine": {
+		"subtitle": "subtitles.tractorsub.tractor_engine",
+		"sounds": ["tractorsub:tractor_engine"]
+	},
+	"submarine_dive": {
+		"subtitle": "subtitles.tractorsub.submarine_dive",
+		"sounds": ["tractorsub:submarine_dive"]
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": ["  I", "IFI", "C C"],
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"F": "minecraft:furnace",
+		"C": "minecraft:coal_block"
+	},
+	"result": { "id": "tractorsub:tractor" }
+}

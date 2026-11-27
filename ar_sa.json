@@ -1,0 +1,8 @@
+{
+	"entity.tractorsub.tractor": "جرار",
+	"entity.tractorsub.submarine": "غواصة",
+	"item.tractorsub.tractor": "جرار",
+	"item.tractorsub.submarine": "غواصة",
+	"subtitles.tractorsub.tractor_engine": "صوت محرك الجرار",
+	"subtitles.tractorsub.submarine_dive": "صوت الغواصة"
+}
