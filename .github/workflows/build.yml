@@ -13,18 +13,14 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '9.8.2'
-      - name: find the mod folder and build
+      - name: build from the zip
         run: |
-          for z in *.zip; do if [ -f "$z" ]; then unzip -oq "$z"; fi; done
-          dir=$(dirname "$(find . -name build.gradle | head -n 1)")
-          echo "Mod folder: $dir"
-          find . -type f -not -path './.git/*'
-          if [ ! -d "$dir/src/client" ] || [ ! -f "$dir/settings.gradle" ]; then
-            echo "error: the src folder or settings.gradle is missing"; exit 1
-          fi
-          mkdir -p output
-          cd "$dir"
+          zip=$(find . -maxdepth 1 -name '*.zip' | head -n 1)
+          if [ -z "$zip" ]; then echo "error: upload the mod zip to the repository first"; exit 1; fi
+          unzip -q "$zip" -d "$RUNNER_TEMP/mod"
+          cd "$RUNNER_TEMP/mod/tractor-mod"
           gradle build
+          mkdir -p "$GITHUB_WORKSPACE/output"
           cp build/libs/*.jar "$GITHUB_WORKSPACE/output/"
       - uses: actions/upload-artifact@v7
         with:
